@@ -1,4 +1,4 @@
-#** Welcome to Race Royal**
+# Welcome to Race Royal
 
 This is the wiki to the game we are making 
 
