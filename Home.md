@@ -1,15 +1,17 @@
-# Welcome to Race Royal
+<h1> Welcome to Race Royal </h1>
 
 <p>This is the wiki to the game we are making called "Race Royal" for a school project, and is based off of Mario cart and Fortnite. But its mostly based off of Mario cart <br> <br> The game message is Hope and we chose it because we didn't really now what to chose but it worked out either way.</P>
 
-## What is the game
+<h2> What is the game </h2>
 
-<p>This is the beginning of a game we are making called "Race Royal". Its a racing game of which there are 3 modes,  Classic, Survival, and Elimination.
+<p> This is the beginning of a game we are making called "Race Royal". Its a racing game of which there are 3 modes,  Classic, Survival, and Elimination. <br>
 <br> <strong> Classic </strong>--------This game mode is simple you race against computers and the first to pass the finish line 3 times wins 
 <br> <strong> Survival </strong>-------This game mode is where you race in a normal race until an enemy will show up in-front of you and if it hits you then you die, but if you go around 3 the track 3 times you win. 
-<br> <strong> Elimination </strong>---This game mode is where you compete against computers in a big race where the last to pass the finish line gets eliminated till theirs one left</P>
+<br> <strong> Elimination </strong>---This game mode is where you compete against computers in a big race where the last to pass the finish line gets eliminated till theirs one left </P>
 
-## What did we use
+<h2> What did we use </h2>
 
-* Khan academy 
-* JS
+<ul>
+     <li> Khan academy </li>
+</ul>
+
