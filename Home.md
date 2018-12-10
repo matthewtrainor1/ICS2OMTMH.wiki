@@ -1,6 +1,6 @@
 <h1> Welcome to Race Royal </h1>
 
-<p>This is the wiki to the game we are making called "Race Royal" for a school project, and is based off of Mario cart and Fortnite. But its mostly based off of Mario cart <br> <br> The game message is Hope and we chose it because we didn't really now what to chose but it worked out either way.</P>
+<p>This is the wiki to the game we are making called "Race Royal" for a school project, and is based off of Mario cart and Fortnite. But its mostly based off of Mario cart <br> <br> The game message is <strong> Courage </strong> - <em> "let nothing stand in the way of doing the right thing" </em> and we chose it because we didn't really now what to chose but it worked out either way.</P>
 
 <h2> What is the game </h2>
 
@@ -13,5 +13,6 @@
 
 <ul>
      <li> Khan academy </li>
+     <li> Time</li>
 </ul>
 
