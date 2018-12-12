@@ -17,7 +17,7 @@
 
 <h2> Who is the game for</h2>
 
-<p> The  game is made specifically for kids due to the nature of the project, but just like the Mario games it can be played by anyone who would want. Since the project is made for kids <strong> all of the content is 4+ </strong> </p>
+<p> The  game is made specifically for kids due to the nature of the project, but just like the Mario games it can be played by anyone who would want. Since the project is made for kids so<strong> all of the content is 4+. </strong> </p>
 
 <h2> What did we use </h2>
 
