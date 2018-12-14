@@ -1,6 +1,6 @@
 <h1> Welcome to Race Royal </h1>
 
-<p>This is the wiki to the game we are making called "Race Royal" for a school project, and is based off of Mario cart and Fortnite. But its mostly based off of Mario cart <br> <br> The game message is <strong> Courage </strong> - <em> "let nothing stand in the way of doing the right thing" </em> and we chose it because we didn't really now what to chose but it worked out either way.</P>
+<p>This is the wiki to the game we are making called "Race Royal" for a school project, and is based off of Mario cart, Minecraft and Fortnite. But its mostly based off of Mario cart <br> <br> The game message is <strong> Courage </strong> - <em> "let nothing stand in the way of doing the right thing" </em> and we chose it because we didn't really now what to chose but it worked out either way.</P>
 
 <h2> What is the game </h2>
 
@@ -17,7 +17,7 @@
 
 <h2> Who is the game for</h2>
 
-<p> The  game is made specifically for kids due to the nature of the project, but just like the Mario games it can be played by anyone who would want. Since the project is made for kids so<strong> all of the content is 4+. </strong> </p>
+<p> The  game is made specifically for kids due to the nature of the project, but just like the Mario games it can be played by anyone who would want. Since the project is made for kids so<strong> all of the content is 4+. </strong> Unless you find racing violent.</p>
 
 <h2> What did we use </h2>
 
