@@ -9,17 +9,13 @@
 <p>Its a racing game of which there are 3 modes,  Classic, Survival, and Elimination. <br>
 
 <br> <strong> Classic </strong>--------This game mode is simple you race against computers and the first to pass the finish line 3 times wins.
-
 <br> <strong> Survival </strong>-------This game mode is where you race in a normal race until an enemy will show up in-front of you and if it hits you then you die, but if you go around 3 the track 3 times you win. 
-
 <br> <strong> Elimination </strong>---This game mode is where you compete against computers in a big race where the last to pass the finish line gets eliminated till theirs one left </P>
 
 <p> Next is the playing types, in that I mean Solo, Duo, and Squads. <br>
 
 <br> <strong> Solo </strong>-----------This mode is simple, playing the game by your self.
-
 <br> <strong> Duo </strong> -----------This mode is if 2 people want to play together.
-
 <br> <strong> Squads </strong> --------This mode is if 4 people want to play together.
 </p>
 
